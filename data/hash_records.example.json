@@ -1,0 +1,26 @@
+{
+  "data/sample_files/empty.txt": {
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "path": "data/sample_files/empty.txt",
+    "size": 0,
+    "timestamp": "2026-12-27T14:45:00+00:00"
+  },
+  "data/sample_files/image.png": {
+    "hash": "b1ff9c8ea3a780bad09b346c423d2d0e46815926879b18e841d928376a946640",
+    "path": "data/sample_files/image.png",
+    "size": 69,
+    "timestamp": "2026-12-27T14:45:00+00:00"
+  },
+  "data/sample_files/notes.txt": {
+    "hash": "ecdf52e27f452f5cb1c79f2c065b2ad1135b96daa5bc6da1c5fd5abfd651334d",
+    "path": "data/sample_files/notes.txt",
+    "size": 65,
+    "timestamp": "2026-12-27T14:45:00+00:00"
+  },
+  "data/sample_files/report.txt": {
+    "hash": "2f46bb5695cae1c4bee6a8a0d6d9a4c8a0a94b5f0e7e6a2a76e5ff2e1dd8f4c2",
+    "path": "data/sample_files/report.txt",
+    "size": 72,
+    "timestamp": "2026-12-27T14:45:00+00:00"
+  }
+}
